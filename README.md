@@ -1,2 +1,2 @@
-# tabnewscover
-cópia do tab news do dechamps
+projetos sites
+testando IAs (open lovable)
